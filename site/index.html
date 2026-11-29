@@ -4,11 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#190e1a" />
+    <script>
+      try {
+        if (localStorage.getItem("arkany-theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+        }
+      } catch {
+        // Use the default theme when storage is unavailable.
+      }
+    </script>
     <meta name="description" content="Расклад на три карты и коллекция колод Таро." />
     <link rel="icon" href="./assets/mark.webp" type="image/webp" />
     <title>Арканы — гадания на Таро</title>
-    <script type="module" crossorigin src="./assets/index-bXoY3cCP.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BY2bcj3V.css">
+    <script type="module" crossorigin src="./assets/index-BfNenPHm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DxbWJUdt.css">
   </head>
   <body>
     <div id="root"></div>

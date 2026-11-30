@@ -6,7 +6,8 @@
     <meta name="theme-color" content="#190e1a" />
     <script>
       try {
-        if (localStorage.getItem("arkany-theme") === "light") {
+        const saved = localStorage.getItem("arkany-browser-state");
+        if ((saved ? JSON.parse(saved)?.guest?.theme : localStorage.getItem("arkany-theme")) === "light") {
           document.documentElement.dataset.theme = "light";
         }
       } catch {
@@ -16,8 +17,8 @@
     <meta name="description" content="Расклад на три карты и коллекция колод Таро." />
     <link rel="icon" href="./assets/mark.webp" type="image/webp" />
     <title>Арканы — гадания на Таро</title>
-    <script type="module" crossorigin src="./assets/index-UIH588Dp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CpnJ5ls1.css">
+    <script type="module" crossorigin src="./assets/index-CNnDoe8t.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CPtePZ2v.css">
   </head>
   <body>
     <div id="root"></div>

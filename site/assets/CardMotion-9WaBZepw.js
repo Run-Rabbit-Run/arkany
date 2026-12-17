@@ -1,4 +1,4 @@
-import{r as F,j as C}from"./index-CtZzlQkX.js";const j=""+new URL("classic-D3I0CmVm.png",import.meta.url).href,Y=`
+import{r as F,j as C}from"./index-C6aZJmDS.js";const j=""+new URL("classic-D3I0CmVm.png",import.meta.url).href,Y=`
 vec4 sampleFrame(vec2 p) {
   vec2 edge = min(p, size - p);
   if (min(edge.x, edge.y) > 12.0 && max(edge.x, edge.y) > 58.0) return vec4(0.0);
